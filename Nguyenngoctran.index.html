@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>NGUYỄN NGỌC TRÂN-12D5 </title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Trang Web Cá Nhân</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    .quote{
+    font-style: italic;
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+    text-align:center;
+    position:relative;
+    padding:25px;
+}
+
+.quote::before{
+    content:"“";
+    font-size:60px;
+    color:#ff69b4;
+    position:absolute;
+    top:-20px;
+    left:20px;
+}
+
+.quote::after{
+    content:"”";
+    font-size:60px;
+    color:#ff69b4;
+    position:absolute;
+    bottom:-20px;
+    right:20px;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* NỀN GRADIENT */
+body{
+    background: linear-gradient(135deg,
+        #ffb6c1,
+        #ffc0cb,
+        #e6ccff,
+        #ffd6e8);
+    background-size:400% 400%;
+    animation: bgMove 12s ease infinite;
+    overflow-x:hidden;
+    color:#333;
+}
+
+/* HIỆU ỨNG RƠI */
+.falling{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:-10%;
+    left:0;
+    pointer-events:none;
+    z-index:0;
+}
+
+.falling span{
+    position:absolute;
+    animation: fall linear infinite;
+    opacity:0.9;
+    font-size:20px;
+}
+
+/* HEADER */
+header{
+    position:relative;
+    z-index:1;
+    text-align:center;
+    padding:70px 20px;
+    background:linear-gradient(to right,#ff69b4,#d291ff);
+    color:white;
+}
+
+header h1{
+    font-size:42px;
+    text-shadow:0 0 20px #fff;
+}
+
+/* CHỮ GÕ */
+#typing{
+    font-size:20px;
+    margin-top:15px;
+    min-height:32px;
+}
+
+/* PHÁT SÁNG */
+.glow{
+    animation: glowEffect 1.5s infinite alternate;
+    font-weight:bold;
+}
+
+@keyframes glowEffect{
+    from{
+        text-shadow:0 0 5px currentColor,
+                    0 0 10px currentColor;
+    }
+    to{
+        text-shadow:0 0 10px currentColor,
+                    0 0 20px currentColor,
+                    0 0 30px currentColor;
+    }
+}
+
+/* SECTION */
+section{
+    position:relative;
+    z-index:1;
+    background:rgba(255,255,255,0.9);
+    margin:40px auto;
+    padding:30px;
+    width:90%;
+    max-width:900px;
+    border-radius:25px;
+    box-shadow:0 15px 30px rgba(255,105,180,0.35);
+    animation: fadeUp 1.5s;
+}
+
+section h2{
+    text-align:center;
+    color:#ff1493;
+    margin-bottom:20px;
+}
+
+/* LIST */
+ul{
+    list-style:none;
+    font-size:17px;
+}
+
+ul li{
+    padding:8px 0;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th, table td{
+    border:2px solid #ff69b4;
+    padding:10px;
+    text-align:center;
+}
+
+table th{
+    background:linear-gradient(to right,#ff69b4,#d291ff);
+    color:white;
+}
+
+/* FORM */
+form{
+    display:grid;
+    gap:15px;
+}
+
+input, select, textarea, button{
+    padding:10px;
+    border-radius:12px;
+    border:2px solid #ff69b4;
+    font-size:15px;
+}
+
+button{
+    background:linear-gradient(to right,#ff1493,#d291ff);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(to right,#ff69b4,#c77dff);
+    color:white;
+    position:relative;
+    z-index:1;
+}
+
+/* ANIMATION */
+@keyframes fall{
+    from{transform:translateY(-10%) rotate(0deg);}
+    to{transform:translateY(110vh) rotate(360deg);}
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOA & SAO RƠI -->
+<div class="falling">
+    <span style="left:5%; animation-duration:8s;">🌸</span>
+    <span style="left:15%; animation-duration:6s;">⭐</span>
+    <span style="left:30%; animation-duration:9s;">✨</span>
+    <span style="left:45%; animation-duration:7s;">🌺</span>
+    <span style="left:60%; animation-duration:10s;">💫</span>
+    <span style="left:75%; animation-duration:8s;">🌼</span>
+    <span style="left:90%; animation-duration:6s;">⭐</span>
+</div>
+
+<header>
+    <h1>✨ TRANG WEB CÁ NHÂN ✨</h1>
+    <p id="typing"></p>
+</header>
+
+<section>
+    <h2>👤 Giới Thiệu Bản Thân</h2>
+    <ul>
+        <li><b>Họ và tên:</b> NGUYỄN NGỌC TRÂN</li>
+        <li><b>Lớp:</b> 12D5</li>
+        <li><b>Tổ:</b> Tổ 4</li>
+        <li><b>Trường:</b> THPT NGUYỄN KHUYẾN</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🎯 Năng Khiếu & Sở Thích</h2>
+    <ul>
+        <li>🌸 Năng khiếu: Thiết kế, sáng tạo, nấu ăn</li>
+        <li>🎵 Sở thích: Nghe nhạc, xem phim</li>
+        <li>💻 Đam mê: Công nghệ & kinh doanh</li>
+    </ul>
+</section>
+<section>
+    <h2>🌱 Câu Nói Về Sự Cố Gắng</h2>
+    <p class="quote">
+        Cuộc sống không phải lúc nào cũng trải đầy hoa hồng.
+        Sẽ có những ngày ta mệt mỏi, chán nản và muốn bỏ cuộc.
+        Nhưng chính trong những khoảnh khắc khó khăn ấy, sự cố gắng
+        âm thầm lại trở thành sức mạnh lớn nhất. Mỗi bước đi nhỏ hôm nay,
+        mỗi lần không từ bỏ, đều đang đưa ta tiến gần hơn đến ước mơ của mình.
+        Thành công không dành cho người giỏi nhất,
+        mà dành cho người kiên trì đến cuối cùng.
+    </p>
+</section>
+
+<section>
+    <h2>📚 Thời Khóa Biểu</h2>
+    <table>
+
+    <tr>
+
+        <th>Tiết</th>
+
+        <th>Thứ 2</th>
+
+        <th>Thứ 3</th>
+
+        <th>Thứ 4</th>
+
+        <th>Thứ 5</th>
+
+        <th>Thứ 6</th>
+
+        <th>Thứ 7</th>
+
+    </tr>
+
+    <tr>
+
+        <td>1</td>
+
+        <td>Chào cờ</td>
+
+        <td>Tin học</td>
+
+        <td>Ngữ văn</td>
+
+        <td>Toán học</td>
+
+        <td>GDKT-PL</td>
+
+        <td>Địa lý</td> 
+
+    </tr>
+
+    <tr>
+
+        <td>2</td>
+
+        <td>GD LSDP</td>
+
+        <td>Tin học</td>
+
+        <td>Ngữ văn</td>
+
+        <td>Toán học</td>
+
+        <td>GDKT-PL</td>
+
+        <td>Địa lý</td>
+
+    </tr>
+
+    <tr>
+
+      <td>3</td>
+
+      <td>Lịch sử</td>
+
+      <td>Ngoại ngữ</td>
+
+      <td>Thể dục</td>
+
+      <td>Ngoại ngữ</td>
+
+      <td>Lịch sử</td>
+
+      <td>Ngữ văn</td>
+
+   </tr>
+
+   <tr>
+
+      <td>4</td>
+
+      <td>Hóa học</td>
+
+      <td>Toán học</td>
+
+      <td>Toán học</td>
+
+      <td>Ngoại ngữ</td>
+
+      <td>Ngữ văn</td>
+
+      <td>Thể dục</td>
+
+   </tr>
+
+   <tr>
+
+      <td>5</td>
+
+      <td>Hóa học</td>
+
+      <td>Toán học</td>
+
+      <td>Toán học</td>
+
+      <td>Ngữ văn</td>
+
+      <td>Ngữ văn</td>
+
+      <td>Sinh hoạt</td>
+
+   </tr>
+
+</table>
+</section>
+
+<section>
+    <h2>🚚 Ngành Học Logistics</h2>
+    <p>
+        Logistics là ngành quản lý vận chuyển, kho bãi,
+        chuỗi cung ứng và phân phối hàng hóa, đóng vai trò
+        quan trọng trong nền kinh tế hiện đại.
+    </p>
+</section>
+
+<section>
+    <h2>📝 Form Thông Tin</h2>
+    <form>
+        <input type="text" placeholder="Họ và tên">
+        <input type="email" placeholder="Email">
+        <select>
+            <option>Bạn quan tâm nội dung nào?</option>
+            <option>Web cá nhân</option>
+            <option>Ngành Logistics</option>
+            <option>Thiết kế</option>
+        </select>
+        <textarea rows="4" placeholder="Góp ý của bạn"></textarea>
+        <button>Gửi 💌</button>
+    </form>
+</section>
+
+<footer>
+    💖 Trang web cá nhân – Tone hồng pastel & hiệu ứng động ✨
+</footer>
+
+<script>
+const text = "Xin chào! Mình là Nguyễn Ngọc Trân – học sinh lớp 12D5, Tổ 4 💖";
+let i = 0;
+
+function typeGlow(){
+    if(i < text.length){
+        const span = document.createElement("span");
+        span.textContent = text.charAt(i);
+        span.style.color = "white";   // CỐ ĐỊNH MÀU TRẮNG
+        span.classList.add("glow");
+
+        document.getElementById("typing").appendChild(span);
+        i++;
+        setTimeout(typeGlow, 90);
+    }
+}
+
+typeGlow();
+</script>
+
+</body>
+</html>
